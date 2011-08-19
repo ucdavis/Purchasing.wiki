@@ -2,11 +2,15 @@ After finalizing the [Software Requirement Specification (Kerberos login require
 
 Alan Lai, the Project Lead, started by divvying up tasks and assigning them to teams:
 
+![Alan](https://lh3.googleusercontent.com/-mvRuYJkq_cg/Tk7K_GBotfI/AAAAAAAA9-M/nQp4WRresRs/s800/IMG_0648.JPG)
+
 ![Teams](https://lh4.googleusercontent.com/-NJB7d-MWLxo/Tk6xdLZRUhI/AAAAAAAA980/H_jp5E70Cng/s800/IMG_0645.JPG)
 
 ![Tasks](https://lh3.googleusercontent.com/-LHPrSrdlnr4/Tk6xdQ9bRuI/AAAAAAAA988/Z9Ne1cO6bu8/s912/IMG_0644.JPG)
 
 We have Christopher Thielen and Scott Dyer as one Pair-Programming team:
+
+![Christopher and Scott](https://lh6.googleusercontent.com/-YBXXuJk7-A4/Tk7LC46c65I/AAAAAAAA9-Y/yadRGYVPf2c/s912/IMG_0649.JPG)
 
 And James Cubbage and Jason Sylvestre as another Pair-Programming team:
 
