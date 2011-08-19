@@ -12,6 +12,9 @@ We have Christopher Thielen and Scott Dyer as one Pair-Programming team:
 
 And James Cubbage and Jason Sylvestre as another Pair-Programming team:
 
+![Jason and James](https://lh5.googleusercontent.com/-Qpd6w4H71j0/Tk61Wdxh5pI/AAAAAAAA99o/KlxmREIfyDo/s912/IMG_0647.JPG)
+Here James is doing his first commit to the GitHub Repository for Purchasing!
+
 And Scott Kirkland as the lead programmer and code-reviewer:
 
 ![Code Review](https://lh4.googleusercontent.com/-s4ZPn7_IDKg/Tk6xd_umVCI/AAAAAAAA99E/w9sPl1KVP10/s800/IMG_0643.JPG)
