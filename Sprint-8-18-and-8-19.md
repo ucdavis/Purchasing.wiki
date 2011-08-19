@@ -2,28 +2,23 @@ After finalizing the Software Requirement Specification with the Pre-Purchasing 
 
 Alan Lai, the Project Manager, started by divvying up tasks and assigning them to teams:
 
-**Teams**
 ![Teams](https://lh4.googleusercontent.com/-NJB7d-MWLxo/Tk6xdLZRUhI/AAAAAAAA980/H_jp5E70Cng/s800/IMG_0645.JPG)
 
-**Tasks**
 ![Tasks](https://lh3.googleusercontent.com/-LHPrSrdlnr4/Tk6xdQ9bRuI/AAAAAAAA988/Z9Ne1cO6bu8/s912/IMG_0644.JPG)
 
 We have Christopher Thielen and Scott Dyer as one Pair-Programming team:
 
 And James Cubbage and Jason Sylvestre as another Pair-Programming team:
 
-**Jason and James**
 ![Jason and James](https://lh5.googleusercontent.com/-Qpd6w4H71j0/Tk61Wdxh5pI/AAAAAAAA99o/KlxmREIfyDo/s912/IMG_0647.JPG)
 Here James is doing his first commit to the GitHub Repository for Purchasing!
 
 And Scott Kirkland as the lead programmer and code-reviewer:
 
-**Code Review**
 ![Code Review](https://lh4.googleusercontent.com/-s4ZPn7_IDKg/Tk6xd_umVCI/AAAAAAAA99E/w9sPl1KVP10/s800/IMG_0643.JPG)
 
 Of course, you need food and caffeine to transmogrify into code:
 
-**Fuel**
 ![Fuel!](https://lh5.googleusercontent.com/-M3lTHTJr0g0/Tk61XUxt5NI/AAAAAAAA99w/PYL_8eKL1mY/s800/IMG_0646.JPG)
 
 We're excited!
