@@ -27,7 +27,11 @@ Of course, you need food and caffeine to transmogrify into code:
 
 Here's some group troubleshooting:
 
+![Group Troubleshooting](https://lh5.googleusercontent.com/-Gw8GtsjQuGM/Tk7sYjg8l_I/AAAAAAAA9-0/JNFVwoPRAyA/s912/IMG_0651.JPG)
 
+We had a great meeting with Susan Sparrevohn, Mike Kuhner, and Jonathon Keller to flesh out the OPS-Kuali/DaFIS integration:
+
+![Meeting with the AFS folks](https://lh4.googleusercontent.com/-u_zeHK_uVg0/Tk7sZ5LOTNI/AAAAAAAA9-8/zEf6zL2WnSk/s912/IMG_0655.JPG)
 
 We're excited! We'll be convening every Wednesday to group-program until project completion.
 
