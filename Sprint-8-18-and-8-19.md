@@ -1,4 +1,4 @@
-After finalizing the [Software Requirement Specification (KerbID required)](https://secure.caes.ucdavis.edu/Dogbert2/Project/Details/19) with the [Pre-Purchasing Steering Committee](https://smartsite.ucdavis.edu/xsl-portal/site/9fdb6db8-7188-4888-b95e-75a4d7a0577b/page/32c08072-113c-42ad-b810-8a8c44a6d3ae), we gathered together our intrepid band of programmers to start tackling this beast.
+After finalizing the [Software Requirement Specification (Kerberos login required)](https://secure.caes.ucdavis.edu/Dogbert2/Project/Details/19) with the [Pre-Purchasing Steering Committee (Kerberos login required)](https://smartsite.ucdavis.edu/xsl-portal/site/9fdb6db8-7188-4888-b95e-75a4d7a0577b/page/32c08072-113c-42ad-b810-8a8c44a6d3ae), we gathered together our intrepid band of programmers to start tackling this beast.
 
 Alan Lai, the Project Lead, started by divvying up tasks and assigning them to teams:
 
@@ -25,6 +25,6 @@ We're excited!
 
 You can check our progress here: [https://github.com/ucdavis/Purchasing/commits/master](https://github.com/ucdavis/Purchasing/commits/master)
 
-If you have a suggestion or want to submit a bug report, you can do so here: [https://ucdavis.uservoice.com/forums/126891-purchasing](https://ucdavis.uservoice.com/forums/126891-purchasing)
+If you have a suggestion or want to submit a bug report, you can do so here (Kerberos login required): [https://ucdavis.uservoice.com/forums/126891-purchasing](https://ucdavis.uservoice.com/forums/126891-purchasing)
 
-And if you want to see if the programmers have gotten your bug/suggestion, you can check here: [https://github.com/ucdavis/Purchasing/issues](https://github.com/ucdavis/Purchasing/issues)
+And if you want to see if the programmers have gotten your bug/suggestion, you can check here (GitHub login required): [https://github.com/ucdavis/Purchasing/issues](https://github.com/ucdavis/Purchasing/issues)
