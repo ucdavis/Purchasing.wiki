@@ -19,4 +19,8 @@ And Scott Kirkland as the lead programmer and code-reviewer:
 
 ![Code Review](https://lh4.googleusercontent.com/-s4ZPn7_IDKg/Tk6xd_umVCI/AAAAAAAA99E/w9sPl1KVP10/s800/IMG_0643.JPG)
 
+Of course, you need food and caffeine to transmogrify into code:
+
+![Fuel!](https://lh5.googleusercontent.com/-M3lTHTJr0g0/Tk61XUxt5NI/AAAAAAAA99w/PYL_8eKL1mY/s800/IMG_0646.JPG)
+
 We're excited!
