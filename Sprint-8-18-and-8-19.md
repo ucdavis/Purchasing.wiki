@@ -21,4 +21,4 @@ Of course, you need food and caffeine to transmogrify into code:
 
 ![Fuel!](https://lh5.googleusercontent.com/-M3lTHTJr0g0/Tk61XUxt5NI/AAAAAAAA99w/PYL_8eKL1mY/s800/IMG_0646.JPG)
 
-We're excited!
+We're excited! You can check our progress here: [https://github.com/ucdavis/Purchasing/commits/master](https://github.com/ucdavis/Purchasing/commits/master)
