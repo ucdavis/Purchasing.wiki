@@ -25,6 +25,10 @@ Of course, you need food and caffeine to transmogrify into code:
 
 ![Fuel!](https://lh5.googleusercontent.com/-M3lTHTJr0g0/Tk61XUxt5NI/AAAAAAAA99w/PYL_8eKL1mY/s800/IMG_0646.JPG)
 
+Here's some group troubleshooting:
+
+
+
 We're excited! We'll be convening every Wednesday to group-program until project completion.
 
 You can check our progress here: [https://github.com/ucdavis/Purchasing/commits/master](https://github.com/ucdavis/Purchasing/commits/master)
