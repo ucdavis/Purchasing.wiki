@@ -27,4 +27,4 @@ You can check our progress here: [https://github.com/ucdavis/Purchasing/commits/
 
 If you have a suggestion or want to submit a bug report, you can do so here: [https://ucdavis.uservoice.com/forums/126891-purchasing](https://ucdavis.uservoice.com/forums/126891-purchasing)
 
-And if you want to see if the programmers have gotten your bug/suggestion, you can check here: 
+And if you want to see if the programmers have gotten your bug/suggestion, you can check here: [https://github.com/ucdavis/Purchasing/issues](https://github.com/ucdavis/Purchasing/issues)
