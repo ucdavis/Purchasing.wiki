@@ -1,6 +1,6 @@
-After finalizing the Software Requirement Specification with the Pre-Purchasing Steering Committee, we gathered together our intrepid band of programmers to start tackling this beast.
+After finalizing the [Software Requirement Specification (KerbID required)](https://secure.caes.ucdavis.edu/Dogbert2/Project/Details/19) with the [Pre-Purchasing Steering Committee](https://smartsite.ucdavis.edu/xsl-portal/site/9fdb6db8-7188-4888-b95e-75a4d7a0577b/page/32c08072-113c-42ad-b810-8a8c44a6d3ae), we gathered together our intrepid band of programmers to start tackling this beast.
 
-Alan Lai, the Project Manager, started by divvying up tasks and assigning them to teams:
+Alan Lai, the Project Lead, started by divvying up tasks and assigning them to teams:
 
 ![Teams](https://lh4.googleusercontent.com/-NJB7d-MWLxo/Tk6xdLZRUhI/AAAAAAAA980/H_jp5E70Cng/s800/IMG_0645.JPG)
 
