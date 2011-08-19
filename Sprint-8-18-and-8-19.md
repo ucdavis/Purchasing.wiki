@@ -12,7 +12,7 @@ We have Christopher Thielen and Scott Dyer as one Pair-Programming team:
 
 ![Christopher and Scott](https://lh6.googleusercontent.com/-YBXXuJk7-A4/Tk7LC46c65I/AAAAAAAA9-Y/yadRGYVPf2c/s912/IMG_0649.JPG)
 
-And James Cubbage and Jason Sylvestre as another Pair-Programming team:
+And Jason Sylvestre and James Cubbage as another Pair-Programming team:
 
 ![Jason and James](https://lh5.googleusercontent.com/-Qpd6w4H71j0/Tk61Wdxh5pI/AAAAAAAA99o/KlxmREIfyDo/s912/IMG_0647.JPG)
 Here James is doing his first commit to the GitHub Repository for Purchasing!
