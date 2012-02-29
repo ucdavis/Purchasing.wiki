@@ -29,6 +29,6 @@
 5.	Emulate brannigan, shows conditional approvals.  No need to go and review order again.
 6.	Show order history page.  Show column preferences.
 7.	Show Email preferences.
-8.	Search, use search term from order.  Search the “SLURMS-1342”
+8.	Search, use search term from order.  Search the “SLURMS-1342” (also 'pizza' gets multiple matches)
 9.	If time is available, show workgroup management page.
 10.	If time is available, show the help pages, it’s ugly but there.
