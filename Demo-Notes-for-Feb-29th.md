@@ -17,6 +17,7 @@
 1. Order Request Page: 
     * Show guided tours (overview, line, or order splits)
     * Local Storage (add a bunch of data and 'accidentally' leave the page)
+    * Commodity Code auto lookup (Human Body Part)
 2. Order Request Page (pjfry), mark yes on conditional approval
     * Put the following code as a note into justification along with some other text. “SLURMS-1342”
     * Also place the code above into the comments of a line item
