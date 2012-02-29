@@ -13,12 +13,15 @@
 
 ### Steps
 
-1. Landing Page
+1. Landing Page (tab through options, show tooltips, pending/urgent notes, activity/comments)
+1. Order Request Page: 
+    * Show guided tours (overview, line, or order splits)
+    * Local Storage (add a bunch of data and 'accidentally' leave the page)
 2. Order Request Page (pjfry), mark yes on conditional approval
     * Put the following code as a note into justification along with some other text. “SLURMS-1342”
     * Also place the code above into the comments of a line item
     *	Point out conditional approval
-    *	Point out custom fields
+    *	Point out custom fields (incl required)
     *	Point out disclaimer
 3.	Emulate awong or oneeye, both have orders pending.  Approve order, so it only shows up on conditional approvals.
 4.	Review an order, add comment and show edit.
