@@ -14,8 +14,8 @@ View of edit permissions for all open orders (you can't edit a closed order).  D
 * Approval directly assigned to user (primary or secondary) and user is not away
 * User has workgroup access (unassigned approval, primary user is away, admin permission)
 
-### vPendingOrders
-
 # Page List Views
+
+### vPendingOrders
 
 List of a user's pending orders used for the front page.  Uses the vEditAccess as a back to determine access.
