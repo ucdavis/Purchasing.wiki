@@ -9,6 +9,8 @@ Nov 22, 2023 9:00 PM
     a.  Edit OrderTypes, add AE, Aggie Enterprise,
         \[PurchaserAssignable\] = 0 for now.
 
+4. Disable and/or delete the sync job?
+
 Sometime in December:
 
 1.  Take app Offline
