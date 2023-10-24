@@ -105,3 +105,7 @@ Jan 1, 2024 (or whenever we are supposed to do it)
 2.  Edit OrderTypes: Enable AE \[PurchaserAssignable\]= = 1
 
 3.  Have someone validate an AE order.
+
+
+FYI, DB changes:
+https://app.screencast.com/lrN1Wyozq4Mtl
