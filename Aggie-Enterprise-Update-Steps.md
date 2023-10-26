@@ -112,6 +112,6 @@ FYI, DB changes:
 https://app.screencast.com/lrN1Wyozq4Mtl
 
 
-Run System page:
+Run System page (Need to update commodities and units, this will deactivate all the old commodities and prepare for new ones to be added/activated from AE:
 
 https://app.screencast.com/9bubdHNeJ7RnY
