@@ -69,6 +69,8 @@ Scale DB up to S6
 
 5.  Deploy master into prod web and jobs
 
+This is probably into the staging slot so test and swap
+
 6.  Modify config settings:
 
     a.  Add: (Use SIT values for now)
