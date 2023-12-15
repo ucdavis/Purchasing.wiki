@@ -17,6 +17,8 @@ Sometime in December:
 
 2.  Wait 20 minutes, take jobs offline
 
+Scale DB up to S6
+
 3.  Update Data Base:
 
     a.  Orders: Add
@@ -86,6 +88,8 @@ Sometime in December:
 8.  Start web
 
 9.  Confirm Vendor and other search values are working.
+
+Scale DB back down
 
 10. Inform Admins that they should start updating accounts, vendors, and
     shipping addresses.
